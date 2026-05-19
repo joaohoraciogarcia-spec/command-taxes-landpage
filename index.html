@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma tributária inteligente para escritórios de contabilidade. Automatize declarações de IRPF, gerencie clientes e escale seu escritório com IA.">
+  <title>Command Taxes — Operating System para Contabilidades</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════
+     NAV
+══════════════════════════════════════════════ -->
+<nav>
+  <a href="#" class="nav-logo">
+    <img src="img/logo.svg" width="34" height="26" alt="Command Taxes logo">
+    <div class="nav-logo-text">
+      <div class="nav-logo-main">COMMAND</div>
+      <div class="nav-logo-sub">TAXES</div>
+      <div class="nav-os">Operating System</div>
+    </div>
+  </a>
+
+  <div class="nav-links">
+    <a href="#funcionalidades">Funcionalidades</a>
+    <a href="#como-funciona">Como Funciona</a>
+    <a href="#planos">Planos</a>
+    <a href="#faq">FAQ</a>
+  </div>
+
+  <div class="nav-cta">
+    <a href="#planos" class="btn btn-ghost">Ver Planos</a>
+    <a href="#" class="btn btn-primary">Começar Grátis →</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Texto -->
+      <div>
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Novo · Temporada IR 2025 aberta
+        </div>
+        <h1 class="hero-title">
+          O sistema operacional<br>
+          do escritório<br>
+          <span class="grad-text">contábil moderno.</span>
+        </h1>
+        <p class="hero-sub">
+          Automatize declarações de IRPF do início ao fim. Portal do cliente, IA tributária, checklist inteligente e transmissão à Receita Federal — tudo em uma plataforma.
+        </p>
+        <div class="hero-actions">
+          <a href="#planos" class="btn btn-primary btn-xl">Começar agora — é grátis</a>
+          <a href="#como-funciona" class="btn btn-ghost btn-lg">Ver demonstração →</a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="avatars">
+            <div class="av">RC</div>
+            <div class="av">AP</div>
+            <div class="av">MT</div>
+            <div class="av">JL</div>
+          </div>
+          <span>+240 contadores já usam o Command Taxes</span>
+        </div>
+      </div>
+
+      <!-- Dashboard mock -->
+      <div class="hero-visual">
+        <div class="float-badge b1">
+          <div class="float-badge-label">Restituições totais</div>
+          <div class="float-badge-val" style="color:var(--green)">R$ 284.000</div>
+        </div>
+
+        <div class="dashboard-mock">
+          <div class="mock-topbar">
+            <div class="mock-dot" style="background:#ff5f57"></div>
+            <div class="mock-dot" style="background:#febc2e"></div>
+            <div class="mock-dot" style="background:#28c840"></div>
+            <span style="font-size:11px;color:var(--muted);margin-left:12px;font-family:monospace">commandtaxes.com.br/dashboard</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-stat-row">
+              <div class="mock-stat">
+                <div class="mock-stat-val" style="color:var(--text)">142</div>
+                <div class="mock-stat-label">Clientes ativos</div>
+              </div>
+              <div class="mock-stat">
+                <div class="mock-stat-val" style="color:var(--green)">89</div>
+                <div class="mock-stat-label">IRs concluídos</div>
+              </div>
+              <div class="mock-stat">
+                <div class="mock-stat-val" style="color:var(--yellow)">23</div>
+                <div class="mock-stat-label">Pendentes</div>
+              </div>
+              <div class="mock-stat">
+                <div class="mock-stat-val" style="color:var(--accent)">R$48k</div>
+                <div class="mock-stat-label">Receita/mês</div>
+              </div>
+            </div>
+            <div class="mock-table">
+              <div class="mock-row" style="background:rgba(255,255,255,0.02);border-bottom:1px solid var(--border)">
+                <span style="font-size:9px;color:var(--muted);flex:1">CLIENTE</span>
+                <span style="font-size:9px;color:var(--muted);width:70px">STATUS</span>
+                <span style="font-size:9px;color:var(--muted);width:50px">SCORE</span>
+              </div>
+              <div class="mock-row">
+                <div class="mock-av" style="background:linear-gradient(135deg,#C9B06A,#A896D4)"></div>
+                <div class="mock-name">Maria F. Lima</div>
+                <div class="mock-pill pill-r" style="width:70px;text-align:center">Doc. Faltando</div>
+                <div style="width:50px;display:flex;align-items:center;gap:4px">
+                  <div class="mock-bar-wrap"><div class="mock-bar" style="width:78%;background:var(--red)"></div></div>
+                  <span class="mock-score">78</span>
+                </div>
+              </div>
+              <div class="mock-row">
+                <div class="mock-av" style="background:linear-gradient(135deg,#A896D4,#3B3FDD)"></div>
+                <div class="mock-name">João Oliveira</div>
+                <div class="mock-pill pill-b" style="width:70px;text-align:center">Em Revisão</div>
+                <div style="width:50px;display:flex;align-items:center;gap:4px">
+                  <div class="mock-bar-wrap"><div class="mock-bar" style="width:42%;background:var(--yellow)"></div></div>
+                  <span class="mock-score">42</span>
+                </div>
+              </div>
+              <div class="mock-row">
+                <div class="mock-av" style="background:linear-gradient(135deg,#00e5a0,#3B3FDD)"></div>
+                <div class="mock-name">Carla Santos</div>
+                <div class="mock-pill pill-g" style="width:70px;text-align:center">Concluído</div>
+                <div style="width:50px;display:flex;align-items:center;gap:4px">
+                  <div class="mock-bar-wrap"><div class="mock-bar" style="width:12%;background:var(--green)"></div></div>
+                  <span class="mock-score">12</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="float-badge b2">
+          <div class="float-badge-label">IA detectou</div>
+          <div class="float-badge-val" style="color:var(--yellow)">12 alertas</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     LOGOS STRIP
+══════════════════════════════════════════════ -->
+<div style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container" style="padding-top:32px;padding-bottom:32px">
+    <p class="logos-label">Integra com as principais plataformas</p>
+    <div class="logos-row">
+      <span class="logo-chip">Receita Federal</span>
+      <span class="logo-chip">e-CAC</span>
+      <span class="logo-chip">B3</span>
+      <span class="logo-chip">Meu INSS</span>
+      <span class="logo-chip">SOUGOV</span>
+      <span class="logo-chip">Autentique</span>
+      <span class="logo-chip">Mercado Pago</span>
+      <span class="logo-chip">WhatsApp API</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     FUNCIONALIDADES
+══════════════════════════════════════════════ -->
+<section id="funcionalidades">
+  <div class="container">
+    <div class="animate">
+      <div class="section-label">✦ Funcionalidades</div>
+      <h2 class="section-title">Tudo que seu escritório<br>precisa em um lugar só.</h2>
+      <p class="section-sub">Do cadastro do cliente à transmissão para a Receita Federal. Sem planilha, sem e-mail perdido, sem retrabalho.</p>
+    </div>
+    <div class="features-grid animate">
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(201,176,106,0.1)">📥</div>
+        <div class="feat-title">Portal do Cliente</div>
+        <div class="feat-body">Link único e seguro para o cliente enviar documentos. Checklist inteligente adaptado ao perfil — CLT, autônomo, investidor, aposentado.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(139,127,246,0.1)">🤖</div>
+        <div class="feat-title">IA Tributária</div>
+        <div class="feat-body">OCR automático categoriza documentos. IA detecta inconsistências, sugere deduções legais e calcula risco de malha fina antes de transmitir.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(59,63,221,0.12)">📊</div>
+        <div class="feat-title">Score de Risco IR</div>
+        <div class="feat-body">Pontuação de 0 a 100 para cada cliente baseada em movimentação bancária, renda variável, patrimônio e consistência documental.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(0,229,160,0.1)">✅</div>
+        <div class="feat-title">Declaração do início ao fim</div>
+        <div class="feat-body">Kanban de declarações, lançamento de rendimentos e deduções, revisão com IA, assinatura digital e transmissão à Receita — tudo integrado.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(255,184,0,0.1)">📱</div>
+        <div class="feat-title">Comunicação Automática</div>
+        <div class="feat-body">WhatsApp, e-mail e SMS automáticos. Lembretes de documentos, avisos de prazo, recibos e notificações de restituição sem esforço manual.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:rgba(168,150,212,0.1)">🎨</div>
+        <div class="feat-title">White Label</div>
+        <div class="feat-body">O cliente vê o logo e as cores do seu escritório. Domínio próprio, WhatsApp do escritório, identidade visual 100% personalizada.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     COMO FUNCIONA
+══════════════════════════════════════════════ -->
+<section id="como-funciona" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="animate" style="text-align:center">
+      <div class="section-label" style="justify-content:center">✦ Como Funciona</div>
+      <h2 class="section-title">5 passos. Do zero à Receita Federal.</h2>
+    </div>
+    <div class="steps animate">
+      <div class="step">
+        <div class="step-num" style="background:rgba(201,176,106,0.1);border:1px solid rgba(201,176,106,0.3);color:var(--gold)">1</div>
+        <div class="step-label">Cadastra o cliente</div>
+        <div class="step-desc">Selecione o perfil e o sistema gera o checklist personalizado automaticamente.</div>
+      </div>
+      <div class="step">
+        <div class="step-num" style="background:rgba(168,150,212,0.1);border:1px solid rgba(168,150,212,0.3);color:var(--lilac)">2</div>
+        <div class="step-label">Envia o link</div>
+        <div class="step-desc">WhatsApp ou e-mail com link único. Cliente acessa sem precisar de login.</div>
+      </div>
+      <div class="step">
+        <div class="step-num" style="background:rgba(139,127,246,0.1);border:1px solid rgba(139,127,246,0.3);color:var(--accent)">3</div>
+        <div class="step-label">IA processa tudo</div>
+        <div class="step-desc">Documentos são lidos, categorizados e analisados automaticamente pela IA.</div>
+      </div>
+      <div class="step">
+        <div class="step-num" style="background:rgba(59,63,221,0.1);border:1px solid rgba(59,63,221,0.3);color:var(--royal)">4</div>
+        <div class="step-label">Você revisa</div>
+        <div class="step-desc">Conferência rápida dos dados, alertas de risco e oportunidades de dedução.</div>
+      </div>
+      <div class="step">
+        <div class="step-num" style="background:rgba(0,229,160,0.1);border:1px solid rgba(0,229,160,0.3);color:var(--green)">5</div>
+        <div class="step-label">Transmite</div>
+        <div class="step-desc">Assinatura digital do cliente e envio direto à Receita Federal com recibo.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     DEPOIMENTOS
+══════════════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="animate" style="text-align:center">
+      <div class="section-label" style="justify-content:center">✦ Depoimentos</div>
+      <h2 class="section-title">Quem já usa, não volta atrás.</h2>
+    </div>
+    <div class="testimonials animate">
+      <div class="testi">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Reduzi de 8 horas para menos de 2 horas por declaração. A IA já pega as inconsistências antes de eu sequer abrir o arquivo. Simplesmente indispensável."</p>
+        <div class="testi-author">
+          <div class="testi-av" style="background:linear-gradient(135deg,#C9B06A,#A896D4)">RC</div>
+          <div>
+            <div class="testi-name">Rodrigo Costa</div>
+            <div class="testi-role">Contador Sênior · São Paulo, SP</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Meus clientes amam o portal. Eles mesmos sobem os documentos sem me ligar. Esse ano atendi 40% mais clientes sem contratar ninguém."</p>
+        <div class="testi-author">
+          <div class="testi-av" style="background:linear-gradient(135deg,#A896D4,#3B3FDD)">AP</div>
+          <div>
+            <div class="testi-name">Ana Paula Ferreira</div>
+            <div class="testi-role">Contadora · Campinas, SP</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"O Score de Risco salvou um cliente de cair em malha fina. O sistema identificou movimentação incompatível que eu teria passado batido."</p>
+        <div class="testi-author">
+          <div class="testi-av" style="background:linear-gradient(135deg,#00e5a0,#3B3FDD)">MT</div>
+          <div>
+            <div class="testi-name">Marcus Teixeira</div>
+            <div class="testi-role">Contador · Belo Horizonte, MG</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     PLANOS
+══════════════════════════════════════════════ -->
+<section id="planos" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="animate" style="text-align:center">
+      <div class="section-label" style="justify-content:center">✦ Planos</div>
+      <h2 class="section-title">Mensalidade fixa.<br>Créditos por declaração.</h2>
+      <p class="section-sub" style="margin:0 auto 16px;text-align:center">Você paga uma assinatura mensal pelo acesso à plataforma e consome créditos conforme declara. Sem surpresas, sem limite oculto.</p>
+      <div class="pricing-note">💡 1 crédito = 1 declaração de IRPF completa</div>
+    </div>
+
+    <div class="pricing-grid animate">
+
+      <!-- BÁSICO -->
+      <div class="plan-card">
+        <div class="plan-badge" style="background:rgba(107,122,158,0.1);color:var(--muted);border:1px solid var(--border)">Starter</div>
+        <div class="plan-name">Básico</div>
+        <div class="plan-desc">Para contadores autônomos começando a organizar o processo.</div>
+        <div class="plan-price-area">
+          <div class="plan-price" style="color:var(--text)"><sup>R$</sup>97</div>
+          <div class="plan-price-period">por mês · inclui 5 créditos</div>
+          <div class="plan-price-note">+ R$ 24 por crédito adicional</div>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Portal do cliente com link único</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Checklist inteligente por perfil</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Upload e organização de documentos</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">IA básica de categorização</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Notificações por e-mail</span></li>
+          <li><span class="check check-off">✓</span><span style="color:var(--faint)">WhatsApp automático</span></li>
+          <li><span class="check check-off">✓</span><span style="color:var(--faint)">Score de Risco IA</span></li>
+          <li><span class="check check-off">✓</span><span style="color:var(--faint)">White label</span></li>
+        </ul>
+        <a href="#" class="btn btn-ghost" style="width:100%;justify-content:center">Começar grátis</a>
+      </div>
+
+      <!-- PRO -->
+      <div class="plan-card featured">
+        <div class="plan-badge" style="background:rgba(139,127,246,0.12);color:var(--accent);border:1px solid rgba(139,127,246,0.3)">⭐ Mais popular</div>
+        <div class="plan-name" style="background:var(--grad-ui);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Pro</div>
+        <div class="plan-desc">Para escritórios que querem escalar com eficiência real.</div>
+        <div class="plan-price-area">
+          <div class="plan-price" style="background:var(--grad-ui);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text"><sup>R$</sup>297</div>
+          <div class="plan-price-period">por mês · inclui 20 créditos</div>
+          <div class="plan-price-note">+ R$ 19 por crédito adicional</div>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Tudo do Básico</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">IA Tributária completa (alertas, score)</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">WhatsApp Business automático</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Assinatura digital integrada</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Histórico de IRs anteriores</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Relatórios de produtividade</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Gestão de equipe (até 5 usuários)</span></li>
+          <li><span class="check check-off">✓</span><span style="color:var(--faint)">White label / domínio próprio</span></li>
+        </ul>
+        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;box-shadow:0 8px 24px rgba(59,63,221,0.3)">Começar grátis →</a>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="plan-card">
+        <div class="plan-badge" style="background:rgba(201,176,106,0.1);color:var(--gold);border:1px solid rgba(201,176,106,0.25)">Enterprise</div>
+        <div class="plan-name" style="color:var(--gold)">Premium</div>
+        <div class="plan-desc">Para grandes escritórios e redes de franquias contábeis.</div>
+        <div class="plan-price-area">
+          <div class="plan-price" style="color:var(--gold)"><sup>R$</sup>797</div>
+          <div class="plan-price-period">por mês · inclui 60 créditos</div>
+          <div class="plan-price-note">+ R$ 14 por crédito adicional</div>
+        </div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Tudo do Pro</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">White label completo + domínio próprio</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Usuários ilimitados</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">API access para integrações</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Múltiplos escritórios / filiais</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Suporte dedicado (WhatsApp direto)</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">Onboarding e treinamento da equipe</span></li>
+          <li><span class="check check-on">✓</span><span class="feat-text-on">SLA garantido 99.9% uptime</span></li>
+        </ul>
+        <a href="#" class="btn btn-ghost" style="width:100%;justify-content:center;border-color:rgba(201,176,106,0.3);color:var(--gold)">Falar com consultor</a>
+      </div>
+    </div>
+
+    <!-- CRÉDITOS -->
+    <div class="credits-box animate">
+      <div>
+        <div class="section-label">💡 Entenda os créditos</div>
+        <h3 class="credits-title">Por que cobrar<br>por declaração?</h3>
+        <p class="credits-sub">Créditos garantem que você pague proporcionalmente ao uso real. Escritórios menores não pagam pelo que não usam. Quem declara mais, tem custo menor por declaração.</p>
+        <p style="font-size:13.5px;color:var(--muted);line-height:1.7">Os créditos incluídos no plano nunca expiram dentro do período de vigência da assinatura. E se precisar de mais, é só comprar avulso com desconto.</p>
+      </div>
+      <div>
+        <div class="credit-items">
+          <div class="credit-item">
+            <span class="credit-emoji">📄</span>
+            <div>
+              <div class="credit-label">Declaração simples (CLT, aposentado)</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:2px">Sem renda variável ou empresa</div>
+            </div>
+            <div class="credit-cost" style="color:var(--green)">1 crédito</div>
+          </div>
+          <div class="credit-item">
+            <span class="credit-emoji">📊</span>
+            <div>
+              <div class="credit-label">Declaração completa (investidor, autônomo)</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:2px">Renda variável, carnê-leão, B3</div>
+            </div>
+            <div class="credit-cost" style="color:var(--yellow)">1 crédito</div>
+          </div>
+          <div class="credit-item">
+            <span class="credit-emoji">✏️</span>
+            <div>
+              <div class="credit-label">Retificação de declaração anterior</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:2px">Correção ou malha fina</div>
+            </div>
+            <div class="credit-cost" style="color:var(--accent)">0,5 crédito</div>
+          </div>
+          <div class="credit-item">
+            <span class="credit-emoji">📦</span>
+            <div>
+              <div class="credit-label">Pacote extra de 10 créditos</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:2px">Compra avulsa a qualquer momento</div>
+            </div>
+            <div class="credit-cost" style="color:var(--gold)">R$ 180</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════════ -->
+<section id="faq">
+  <div class="container">
+    <div class="animate" style="text-align:center;margin-bottom:0">
+      <div class="section-label" style="justify-content:center">✦ Perguntas Frequentes</div>
+      <h2 class="section-title">Tirou suas dúvidas?</h2>
+    </div>
+    <div class="faq-list animate">
+      <div class="faq-item">
+        <div class="faq-q">Preciso instalar alguma coisa?</div>
+        <div class="faq-a">Não. O Command Taxes é 100% web. Acesse pelo navegador, sem instalação. Funciona no computador, celular e tablet.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Os créditos não utilizados expiram?</div>
+        <div class="faq-a">Os créditos incluídos no plano são válidos enquanto sua assinatura estiver ativa. Créditos comprados avulsamente têm validade de 12 meses.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">O cliente precisa criar uma conta?</div>
+        <div class="faq-a">Não. O cliente acessa pelo link que você envia, sem cadastro e sem senha. A experiência é totalmente simplificada para ele.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Posso personalizar com o logo do meu escritório?</div>
+        <div class="faq-a">Sim, nos planos Pro e Enterprise. O cliente vê seu logo, suas cores e até o endereço do seu domínio próprio no portal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Os dados dos clientes ficam seguros?</div>
+        <div class="faq-a">Todos os documentos são criptografados ponta a ponta. O sistema é 100% em conformidade com a LGPD, com logs de acesso e backup diário automático.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Posso testar antes de pagar?</div>
+        <div class="faq-a">Sim. O período de teste é de 14 dias gratuitos com acesso completo ao plano Pro. Sem cartão de crédito para começar.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     CTA FINAL
+══════════════════════════════════════════════ -->
+<section style="padding:80px 0">
+  <div class="container">
+    <div class="cta-section animate">
+      <h2 class="cta-title">
+        Pronto para declarar<br>
+        <span class="grad-text">mais rápido e com menos erro?</span>
+      </h2>
+      <p class="cta-sub">Comece com 14 dias grátis. Sem cartão de crédito. Cancele quando quiser.</p>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-primary btn-xl">Começar agora — grátis →</a>
+        <a href="#" class="btn btn-ghost btn-lg">Agendar demonstração</a>
+      </div>
+      <p class="cta-fine">+240 escritórios já confiam no Command Taxes · Dados protegidos pela LGPD</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
+          <img src="img/logo.svg" width="32" height="25" alt="Command Taxes">
+          <div>
+            <div style="font-family:var(--font);font-weight:800;font-size:14px;letter-spacing:0.05em;color:var(--text)">COMMAND</div>
+            <div style="font-family:var(--font);font-weight:400;font-size:10px;letter-spacing:0.2em;color:var(--muted)">TAXES</div>
+          </div>
+        </div>
+        <p>O sistema operacional para escritórios de contabilidade que levam o IR a sério.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <a href="#">Funcionalidades</a>
+          <a href="#">Planos e Preços</a>
+          <a href="#">Integrações</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Recursos</h4>
+          <a href="#">Central de Ajuda</a>
+          <a href="#">Documentação</a>
+          <a href="#">Blog</a>
+          <a href="#">Status</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#">Sobre nós</a>
+          <a href="#">Contato</a>
+          <a href="#">Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Command Taxes. Todos os direitos reservados.</span>
+      <span>Feito para contadores brasileiros 🇧🇷</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
